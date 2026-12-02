@@ -1,13 +1,13 @@
 {
-  "updatedAt": 1796198102,
-  "updatedAtHuman": "2026-12-01 23:55:02",
+  "updatedAt": 1796198401,
+  "updatedAtHuman": "2026-12-02 00:00:01",
   "activeSets": 9,
   "generations": 216,
   "totalGenerations": 1913,
   "spotGeneration": 216,
   "futuresGeneration": 216,
   "totalTicks": 11200000,
-  "currentSessionTicks": 460899,
+  "currentSessionTicks": 465741,
   "totalTrades": 286921,
   "bestEquity": 101.03,
   "totalBotsEvolved": 3200000000,
@@ -20,7 +20,7 @@
       "name": "Market \u2192 Market",
       "type": "spot",
       "generation": 216,
-      "ticks": 51211,
+      "ticks": 51749,
       "trades": 62189,
       "equity": 100.76,
       "avgEquity": 100.48
@@ -29,7 +29,7 @@
       "name": "Market \u2192 Limit",
       "type": "spot",
       "generation": 216,
-      "ticks": 51211,
+      "ticks": 51749,
       "trades": 85859,
       "equity": 100.62,
       "avgEquity": 100.22
@@ -38,7 +38,7 @@
       "name": "Limit \u2192 Market",
       "type": "spot",
       "generation": 216,
-      "ticks": 51211,
+      "ticks": 51749,
       "trades": 67851,
       "equity": 101.03,
       "avgEquity": 100.4
@@ -47,7 +47,7 @@
       "name": "Limit \u2192 Limit",
       "type": "spot",
       "generation": 185,
-      "ticks": 51211,
+      "ticks": 51749,
       "trades": 71022,
       "equity": 101.03,
       "avgEquity": 100.78
@@ -56,7 +56,7 @@
       "name": "Medium",
       "type": "futures",
       "generation": 216,
-      "ticks": 51211,
+      "ticks": 51749,
       "trades": 0,
       "equity": 100.0,
       "avgEquity": 100.0
@@ -65,7 +65,7 @@
       "name": "Medium-High",
       "type": "futures",
       "generation": 216,
-      "ticks": 51211,
+      "ticks": 51749,
       "trades": 0,
       "equity": 100.0,
       "avgEquity": 100.0
@@ -74,7 +74,7 @@
       "name": "Low Fee",
       "type": "futures",
       "generation": 216,
-      "ticks": 51211,
+      "ticks": 51749,
       "trades": 0,
       "equity": 99.99,
       "avgEquity": 99.98
@@ -83,7 +83,7 @@
       "name": "Medium-Low",
       "type": "futures",
       "generation": 216,
-      "ticks": 51211,
+      "ticks": 51749,
       "trades": 0,
       "equity": 100.0,
       "avgEquity": 100.0
@@ -92,7 +92,7 @@
       "name": "High Fee",
       "type": "futures",
       "generation": 216,
-      "ticks": 51211,
+      "ticks": 51749,
       "trades": 0,
       "equity": 100.0,
       "avgEquity": 100.0
